@@ -17,7 +17,7 @@ The original work is visible in the [Futurice Automation-with-N8N repository](ht
 
 - Each workflow folder contains:
   - `workflow.json` → n8n workflow export  
-  - Supporting files (e.g. small front-end UIs where relevant)  
+  - Supporting files (e.g. front-end UIs where relevant)  
   - A dedicated `README.md` with workflow-specific documentation  
 
 - A shared `docker-compose.yml` orchestrates **n8n**, **Postgres**, and **pgvector** to enable vector storage.  
@@ -26,7 +26,7 @@ The original work is visible in the [Futurice Automation-with-N8N repository](ht
 
 ## My Role & Contributions
 
-- Designed, implemented, and refined all workflows listed above.  
+- Designed, implemented, and refined workflows listed above.  
 - Integrated AI-based components (embeddings, knowledge base retrieval) and connected external APIs (Slack, Asana, Qdrant, OpenAI).  
 - Set up infrastructure for reproducibility using containerization, workflow exports, and a modular folder structure.  
 - Authored documentation for each workflow to ensure clarity and facilitate reuse or adaptation.  
